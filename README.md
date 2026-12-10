@@ -47,7 +47,7 @@ Windows · V1.0 · 1.34 GB · EXE
 
 ## 演示
 
-[Bilibili](https://www.bilibili.com/video/BV1o9d6YWEhb/) · [YouTube](https://www.youtube.com/watch?v=XzVwpKxQREE) · `example/`
+[Bilibili](https://www.bilibili.com/video/BV1o9d6YWEhb/) · [YouTube](https://www.youtube.com/watch?v=XzVwpKxQREE) 
 
 ## 致谢
 
@@ -56,10 +56,10 @@ Windows · V1.0 · 1.34 GB · EXE
 ## 联系
 
 - Email：gary.gaoyao@gmail.com
-- 小红书：Gary_Is_Coding
 
 ## License
 
-核心代码采用 MIT License。GUI 发行版本仅供学习、研究及非商业用途使用。
+核心代码采用 MIT License。
+GUI 发行版本仅供学习、研究及非商业用途使用。
 
 © Gary Gao
